@@ -18,3 +18,13 @@ Manages the WebDriver instance used in tests.
 Provides methods for explicit waits for various WebElement states.
 
 **ProductSectionProductsWebElementsCollectorToList**
+
+Collects URLs of product elements from a section with pagination support.
+
+**StringRandomizer**
+
+Generates a random string of a specified length.
+
+
+
+
